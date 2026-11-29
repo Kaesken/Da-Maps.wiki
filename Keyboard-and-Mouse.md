@@ -26,6 +26,10 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 | Ctrl-drag from room to room | Link | Unlink them |
 | Click empty space | Label | Add a place name |
 | Drag a place name | any but Link | Move it |
+| Click the map with a material picked | any | Place it (Shift-click to keep placing) |
+| Drag a material | Select | Move it |
+| Drag a material's corner / round handle | any | Resize it / turn it (Alt: turn freely) |
+| Shift-drag over a material | Select | Draw a selection box instead of moving it |
 | Hold **Alt** while placing or dragging | any | Ignore the snap grid |
 | Mouse wheel | any | Zoom in or out at the pointer |
 | Right-drag or middle-drag | any | Move around the map |
@@ -35,7 +39,7 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 
 | Key | Does |
 |---|---|
-| **Ctrl+S** | Save |
+| **Ctrl+S** | Save (works even with the cursor in a text box; a note pops up at the bottom when it's saved) |
 | **Ctrl+Shift+S** | Save as |
 | **Ctrl+O** | Open a map |
 | **Ctrl+N** | New map |
@@ -43,9 +47,13 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 | **Ctrl+Y** or **Ctrl+Shift+Z** | Redo |
 | **Ctrl+A** | Select every room on this floor |
 | **Delete** or **Backspace** | Delete the selection. **Delete** also works with the cursor in an empty text box, like a new room's Title. |
-| **Esc** | Select nothing. In a text box: leave the box. |
+| **Esc** | Stop placing a material, or select nothing. In a text box: leave the box. |
 | **Arrow keys** | Nudge the selection one grid step |
 | **Shift+arrow keys** | Nudge five grid steps |
 | **Page Up / Page Down** | The floor above / below |
 | **F** | Fit the floor to the window |
 | **P** | Show or hide the picture |
+| **M** | Show or hide the materials |
+| **[** / **]** | Turn the selected material 15° |
+| **Ctrl+C** / **Ctrl+V** | Copy the selected material / paste it where the pointer is, the same size and turn |
+| **Ctrl+D** | Duplicate the selected material beside itself |
