@@ -44,11 +44,13 @@ The coloured squares give a room a meaning on the map, using the same colours as
 ## Extra
 
 - **Other names:** other names people search for this room by, one per line. A shop's name is a good one: *general store* for *Mirela's General Store*.
-- **Doorway to:** makes the square a **doorway onto another map** (it gets a pink dashed outline). Pick the map from the list, which shows the maps in your maps folder by name. **Open** jumps straight to that map. A doorway to a map you don't have shows as *(not in your map folder)*. It still works for players, the editor just can't open it for you.
+- **Attach to Map:** attaches the square to **another map** (it gets a pink dashed outline), and players click it to open that map. Pick the map from the list, which shows the maps in your maps folder by name. **Open** jumps straight to that map. A map you don't have shows as *(not in your map folder)*. It still works for players, the editor just can't open it for you.
 
   <img src="https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/doorway.png" alt="A doorway room" width="378">
 
 - **Lich room #:** leave this **blank**. Da'Maps matches every room to Lich's own map by itself, and the number it matched shows here in grey, with the Lich room's title underneath. Only type a number if Da'Maps picked the wrong Lich room: what you type overrides the match. See [Lich room numbers](#lich-room-numbers) below.
+
+- **Indoor / Outdoor:** what Lichborne's Room panel says about the room. **Automatic** (the default) takes it from Lich's map when the room is matched to a Lich room, and otherwise from the room's roof: a room with a roof is indoor. The Automatic choice says which it's using, e.g. *Automatic: Indoor (it has a roof)*. Pick **Indoor** or **Outdoor** only if that's wrong. Select several rooms to set them all at once.
 
 ## Lich room numbers
 
@@ -72,7 +74,7 @@ Nothing about this is saved into the map. The numbers are worked out fresh, so i
 ## Picture
 
 - **Roof:** puts a roof on the room in the map's picture.
-- **Raised roof (upper storey):** shown when Roof is ticked. Gives the room its own roof on top of the roof it joins.
+- **Raise roof / Lower roof:** shown when Roof is ticked. Raise gives the room its own roof, standing on top of the roof it joins; raise again for another storey. Lower brings it down a storey.
 - **Path to #N:** one list per room this room is linked to, setting what the path between them is drawn as: plain link (not drawn), Road, Dirt path, Bridge (wood), Bridge (stone) or River. Hover over it to see which room #N is.
 
 All of this is explained on the [Pictures](Pictures) page.
