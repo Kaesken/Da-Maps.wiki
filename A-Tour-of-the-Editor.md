@@ -17,9 +17,10 @@ From left to right:
 | **as** | What new links are drawn as in the picture: plain link, Road, Dirt path, Bridge (wood), Bridge (stone) or River. Remembered between sessions. |
 | **Floor** | Which floor you're looking at, with its room count, e.g. *Ground floor (35)*. |
 | **+ Floor** | Starts a new, empty floor above the highest one. |
-| **Snap** | Rooms snap to this grid when you place or move them: Off, 5, 10 (the usual) or 20. Hold **Alt** to place freely. |
+| **Snap** | Rooms snap to this grid when you place or move them: Off, 5 (to start with), 10 or 20. Your choice is remembered. Hold **Alt** to place freely. |
 | **⤢ Fit** (F) | Zooms to show the whole floor. |
 | **🖼 Picture** (P) | Shows or hides the painted picture under the rooms. |
+| **🖌 Make picture** | Paints every floor again. Saving already paints the floors that changed. See [Pictures](Pictures). |
 | **🌳 Materials** (M) | Trees, plazas, docks, ships, lakes and cemeteries to place on the map. See [Materials](Pictures#materials). |
 | **👁 Preview** | Opens the map the way Lichborne shows it. See [Preview](#preview) below. |
 | **⇩ Latest maps** | Downloads the newest official maps. See [Getting maps](Getting-Maps). |
@@ -34,7 +35,7 @@ This is where you draw. What you see:
 
 - **Squares** are rooms. A coloured square has a room colour (a shop, a healer…). See [Room details](Room-Details#colour).
 - **A blue outline** means the room is selected.
-- **A pink dashed outline** is a doorway to another map.
+- **A pink dashed outline** is a square attached to another map (**Attach to Map**).
 - **▲ and ▼** inside a room mean it has an exit up or down to another floor.
 - **Solid lines** are exits both ways. **Dashed lines** go one way only.
 - **Line colours** match Lichborne's: **grey** for compass moves (n, ne, e…), **orange** for a climb, **green** for any other move (go, up, down, out, swim…). With Light background on, climbs are blue.
@@ -50,7 +51,7 @@ The panel shows whatever you've selected, and changes as you click:
 
 | You've selected | The panel shows |
 |---|---|
-| Nothing (click empty space) | **The map's own settings**: its name, link name, map id, a health check, and the picture controls. |
+| Nothing (click empty space) | **The map's own settings**: its name, map id, a health check, and the picture controls. |
 | One room | **That room**: title, description, colour, position, extras, picture, and its exits. See [Room details](Room-Details). |
 | Several rooms | **Things to do to all of them**: colour, floor, paths, roofs, linking, unlinking, deleting. |
 | A place name | Its text and position, and a delete button. |
