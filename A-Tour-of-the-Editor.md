@@ -20,6 +20,8 @@ From left to right:
 | **Snap** | Rooms snap to this grid when you place or move them: Off, 5, 10 (the usual) or 20. Hold **Alt** to place freely. |
 | **⤢ Fit** (F) | Zooms to show the whole floor. |
 | **🖼 Picture** (P) | Shows or hides the painted picture under the rooms. |
+| **🌳 Materials** (M) | Trees, plazas, docks, ships, lakes and cemeteries to place on the map. See [Materials](Pictures#materials). |
+| **👁 Preview** | Opens the map the way Lichborne shows it. See [Preview](#preview) below. |
 | **⇩ Latest maps** | Downloads the newest official maps. See [Getting maps](Getting-Maps). |
 | **↶ ↷** | Undo (Ctrl+Z) and redo (Ctrl+Y). |
 | **Save** | Saves the map (Ctrl+S). |
@@ -35,8 +37,9 @@ This is where you draw. What you see:
 - **A pink dashed outline** is a doorway to another map.
 - **▲ and ▼** inside a room mean it has an exit up or down to another floor.
 - **Solid lines** are exits both ways. **Dashed lines** go one way only.
+- **Line colours** match Lichborne's: **grey** for compass moves (n, ne, e…), **orange** for a climb, **green** for any other move (go, up, down, out, swim…). With Light background on, climbs are blue.
 - **Gold text** is a place name (label).
-- **A small number under a room** is the Lich room it's matched to; a **?** in a dashed amber outline means no match. See [Lich room numbers](Room-Details#lich-room-numbers).
+- **A small number on a room** is the Lich room it's matched to; a **?** in a dashed amber outline means no match. See [Lich room numbers](Room-Details#lich-room-numbers).
 - **Underneath** is the map's picture: roads, rivers, bridges and roofs (when 🖼 Picture is on).
 
 **Getting around:** the mouse wheel zooms in on the pointer. Drag with the **right** or **middle** mouse button, or hold **Space** and drag, to move the map. Press **F** to fit the floor to the window.
@@ -68,7 +71,7 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 |---|---|
 | **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Show saved maps folder · Choose Lich folder… · Quit |
 | **Edit** | Undo · Redo · Select all rooms on this floor · Delete selected |
-| **View** | Fit map to window · **Light background** · **Show Lich room numbers** · full screen · developer tools |
+| **View** | Fit map to window · **Light background** · **Show Lich room numbers** · **Preview in Lichborne…** · full screen · developer tools |
 | **Help** | How to use the editor · Check for updates… · About DaMaps Editor |
 
 **Help → How to use the editor** opens a short built-in guide (it also opens the first time you start the editor). Click **Got it** to close it.
@@ -80,3 +83,14 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 **View → Light background** switches the whole editor to a light look. The map's picture is shown brightened, the same way Lichborne shows it to players who use a light theme, so you can see how your roads and roofs will look for them. **It only changes what you see**: pictures are always saved the normal way. The editor remembers your choice.
 
 ![The light background](https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/light.png)
+
+### Preview
+
+**👁 Preview** (or **View → Preview in Lichborne…**) opens a second window showing your map exactly as Lichborne's Da'Maps would show it if the map were added to the official maps: Lichborne's own map view, its labels and room colors, and a freshly painted picture. Unsaved changes are included.
+
+- It follows your background: Lichborne's dark theme normally, its light theme with **Light background** on.
+- It's for **looking only**. Clicking rooms doesn't walk anywhere.
+- After changing the map, click **Update** in the preview to see the change.
+- It opens on a room Da'Maps matched to Lich. A brand-new area with no matched rooms is opened through **Global**, the way a player would find it, and its rooms show as **?** until they match.
+
+![The preview](https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/preview.png)
