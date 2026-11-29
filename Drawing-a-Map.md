@@ -38,6 +38,7 @@ New links take the surface chosen in the toolbar's **as** list (plain link, Road
 - **Click empty space** to put a place name there. It starts as *Place name*, with the text ready for you to type over.
 - **Drag a place name** to move it (with any tool but Link).
 - **Click a place name** to edit its text or position, or delete it, in the side panel.
+- **Place names look the same as in Lichborne**: the same size and letters, so if two names don't overlap in the editor, they won't overlap for players.
 
 ## Doing things to several rooms at once
 
@@ -50,14 +51,14 @@ Select several rooms and the side panel offers:
 | **Colour for all** | Gives every selected room the same colour, or none. |
 | **Floor → Move to** | Moves them all to another floor, including one just above or below. |
 | **Picture → Path between them** | Sets what every path between the selected rooms is drawn as. Shows *(mixed)* when they differ. |
-| **Give them a roof / No roof / Raise their roof** | Roofs for all of them. See [Pictures](Pictures#roofs). |
+| **Give them a roof / No roof / Raise their roof / Lower their roof** | Roofs for all of them. See [Pictures](Pictures#roofs). |
 | **Link them in a row** | Links each room to the next, in the order you selected them. |
 | **Unlink them** | Removes every exit between the selected rooms, both ways. Exits to other rooms stay. |
 | **Delete N rooms** | Deletes them, and every exit leading to them. |
 
 ## Moving things precisely
 
-- **Snap** (toolbar): rooms and labels snap to a 5, 10 or 20 grid when placed or moved. 10 is the default; rooms are 8 across and usually 20 apart. Hold **Alt** while placing or dragging to ignore the grid.
+- **Snap** (toolbar): rooms and labels snap to a 5, 10 or 20 grid when placed or moved. 5 is the default, and the editor remembers what you pick; rooms are 8 across and usually 20 apart. Hold **Alt** while placing or dragging to ignore the grid.
 - **Arrow keys** nudge the selection by one grid step. **Shift+arrow** nudges five steps.
 - In a room's panel you can type an exact **X** and **Y**.
 
