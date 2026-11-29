@@ -28,15 +28,15 @@ You've moved rooms or changed paths or roofs since you made it. Click **Make pic
 
 ### Two buildings next to each other got one roof
 
-Linked rooms with a roof share one roof. Make sure the two buildings' rooms aren't linked directly to each other. Or, if one is an upper storey, tick **Raised roof** on it. See [Roofs](Pictures#roofs).
+Linked rooms with a roof share one roof. Make sure the two buildings' rooms aren't linked directly to each other. Or, if one is an upper storey, click **Raise roof** on it. See [Roofs](Pictures#roofs).
 
 ### Latest maps didn't replace a map I changed
 
 That's on purpose. A map you've changed is only replaced if you choose **Update and replace my changed maps**. See [Latest maps](Getting-Maps#-latest-maps).
 
-### A doorway says "(not in your map folder)"
+### Attach to Map says "(not in your map folder)"
 
-The doorway points at a map you don't have. It still works for players. Run **⇩ Latest maps** to get the official maps, and the doorway's map will appear in the list.
+The square is attached to a map you don't have. It still works for players. Run **⇩ Latest maps** to get the official maps, and the doorway's map will appear in the list.
 
 ### A room shows a ? instead of a Lich number
 
@@ -53,3 +53,7 @@ Find the room in the editor and look at its Lich number. If it's wrong, first ch
 ### The editor's help says something different from this wiki
 
 **Help → Check for updates…**. The wiki describes the newest version.
+
+### Nothing is saved in the art folder
+
+The picture is painted when you save, a moment after the map itself (look for **✓ Picture saved**). If the map uses a hand-painted picture (like the Crossing), saving asks first; if you clicked **Cancel**, nothing is written until you click **🖌 Make picture** in the toolbar. The pictures go in the **art** folder beside your maps (**Show art folder** at the bottom of the map's panel opens it).
