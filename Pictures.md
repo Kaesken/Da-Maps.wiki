@@ -19,6 +19,8 @@ Every link between two rooms can be drawn as one of:
 
 Linked rooms with the same surface become **one smooth curve** through all of them, not a string of straight pieces. Where roads meet, the straightest pair carries on through.
 
+**Roads and dirt paths turn sharply on the grid.** A stretch of road that runs north, south, east or west is always dead straight, and where it turns onto another of those directions it makes a clean corner, like a city street. A stretch that runs at an angle curves smoothly into and out of the straight stretches beside it. Rivers always curve.
+
 ![Road, wooden bridge and river, close up](https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/bridge-dark.png)
 
 There are three ways to set a surface:
@@ -29,6 +31,8 @@ There are three ways to set a surface:
 
 A bridge over a river: draw the river as its own chain of rooms passing under the road, and give the road's links across it **Bridge (wood)** or **Bridge (stone)**. Bridges are drawn above rivers, roads and dirt paths.
 
+**Bridges don't curve.** A bridge goes straight from room to room and turns at an angle, like a real one built of straight spans.
+
 ## Roofs
 
 Tick **Roof** on a room to put a roof on it. **Linked rooms with a roof share one roof**, shaped to all of them, with its ridge running from room to room. That's how a four-room inn gets one big roof instead of four little ones.
@@ -38,17 +42,19 @@ Tick **Roof** on a room to put a roof on it. **Linked rooms with a roof share on
 
 ## Raised roofs
 
-For an **upper storey**, like a tower or a taller wing, tick **Raised roof (upper storey)** on its rooms (it appears once Roof is ticked). Those rooms:
+For an **upper storey**, like a tower or a taller wing, click **Raise roof** on its rooms (it appears once Roof is ticked). Those rooms:
 
 - get **their own roof**, drawn standing **on top of** the roof they join, with a deeper shadow so it looks taller;
 - **stay linked** to the rest of the building;
 - sit **on** the lower roof, which carries on underneath them, so there's never a gap.
 
+Click **Raise roof** again for **another storey**: a tower on top of an upper floor, up to 9 storeys. Each one stands on the one below with a deeper shadow. **Lower roof** brings it down a storey; at the bottom it shares the roof of the rooms it joins again. The panel says how many storeys up the roof is.
+
 | Dark | Light background |
 |---|---|
 | ![Raised roof, dark](https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/roofs-dark.png) | ![Raised roof, light](https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/roofs-light.png) |
 
-The Silver Swan Inn above has a four-room roof and a raised stair tower on its right. To do several rooms at once, select them and click **Raise their roof** (or **Lower their roof**).
+The Silver Swan Inn above has a four-room roof and a raised stair tower on its right. To do several rooms at once, select them and click **Raise their roof** or **Lower their roof**; each click moves them all one storey.
 
 <img src="https://raw.githubusercontent.com/Kaesken/Da-Maps/main/wiki/images/raised-panel.png" alt="A raised room's panel" width="378">
 
@@ -78,18 +84,17 @@ They become part of the picture, so make the picture again after placing or chan
 
 ## Making the picture
 
-When it looks right:
+When it looks right, **save** (**Ctrl+S**). The picture is made for you: a moment after the map is saved, every floor whose roads, roofs or materials changed is painted and saved in the **art** folder, and a note says **✓ Picture saved**. A big map like the Crossing takes a few seconds.
 
-1. **Save** the map. The picture is saved beside it, so the map needs a home first. The editor saves for you if you forget.
-2. Click **empty space** to see the map's panel.
-3. Click **Make picture**.
+- If the map uses a **hand-painted picture** (like the Crossing), saving asks once whether to replace it with the editor's. Say **OK** and it does, now and every time you save. Say **Cancel** and the hand-painted picture stays until you click **🖌 Make picture**.
+- **🖌 Make picture** (toolbar or **File** menu) paints every floor again, changed or not.
 
 The editor paints **every floor** that has paths or roofs and saves one picture per floor:
 
 | | |
 |---|---|
 | **Where** | An `art` folder beside your maps (`Documents\DaMaps\art`). If your map is in the Da'Maps repository's `maps` folder, it's the repository's own `art` folder. **Show art folder** opens it. |
-| **Named** | After the map's link name: `Riverbend.webp`, or `Riverbend@1.webp`, `Riverbend@-1.webp`… when there are several floors. |
+| **Named** | After the map's `.damap` file: `Riverbend.webp`, or `Riverbend@1.webp`, `Riverbend@-1.webp`… when there are several floors. |
 | **Format** | WebP, transparent wherever nothing is drawn, so the map's background shows through. Small enough for players to download quickly. |
 
 The map remembers its pictures. Save the map afterwards (the editor does this for you).
