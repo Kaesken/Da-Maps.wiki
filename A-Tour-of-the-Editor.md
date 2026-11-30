@@ -23,6 +23,7 @@ From left to right:
 | **🖌 Make picture** | Paints every floor again. Saving already paints the floors that changed. See [Pictures](Pictures). |
 | **🌳 Materials** (M) | Trees, plazas, docks, ships, lakes and cemeteries to place on the map. See [Materials](Pictures#materials). |
 | **👁 Preview** | Opens the map the way Lichborne shows it. See [Preview](#preview) below. |
+| **Find room # or name** | Type a room # on this map, a Lich room #, or part of a title (or press **Ctrl+F**). Pick a result to jump to that room. A number no room on the map has finds the exits that lead to it, so you can track down a missing room. |
 | **⇩ Latest maps** | Downloads the newest official maps. See [Getting maps](Getting-Maps). |
 | **↶ ↷** | Undo (Ctrl+Z) and redo (Ctrl+Y). |
 | **Save** | Saves the map (Ctrl+S). |
@@ -70,7 +71,7 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 
 | Menu | Items |
 |---|---|
-| **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Show saved maps folder · Choose Lich folder… · Quit |
+| **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Save as Genie map (.xml)… · Show saved maps folder · Choose Lich folder… · Quit |
 | **Edit** | Undo · Redo · Select all rooms on this floor · Delete selected |
 | **View** | Fit map to window · **Light background** · **Show Lich room numbers** · **Preview in Lichborne…** · full screen · developer tools |
 | **Help** | How to use the editor · Check for updates… · About DaMaps Editor |
